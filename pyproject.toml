@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "typetube"
+version = "4.0.0"
+description = "Official zero-dependency Python SDK for TypeTube (18 platforms, up to 4K/HiFi, multi-worker streaming downloads)"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["typetube*"]
