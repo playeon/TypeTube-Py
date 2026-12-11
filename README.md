@@ -9,7 +9,7 @@ Resolve direct stream URLs (up to **4K video** and **HiFi / 272kbps Opus audio**
 ## Installation
 
 ```bash
-pip install git+https://github.com/playeon/TypeTube-Py.git
+pip install typetube
 ```
 
 Requires **Python 3.10+**. Pure standard library with zero third-party runtime dependencies.

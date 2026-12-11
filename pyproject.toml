@@ -5,10 +5,29 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "typetube"
 version = "4.0.0"
-description = "Official zero-dependency Python SDK for TypeTube (18 platforms, up to 4K/HiFi, multi-worker streaming downloads)"
+description = "Official zero-dependency Python SDK for TypeTube: fast async & sync media & music extraction across 18 platforms."
+readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = { file = "LICENSE" }
+authors = [{ name = "TypeTube" }]
+keywords = ["typetube", "youtube", "youtube-music", "media-extractor", "music-api", "asyncio", "sdk"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Multimedia :: Sound/Audio",
+  "Topic :: Multimedia :: Video",
+]
 dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/playeon/TypeTube-Py"
+Repository = "https://github.com/playeon/TypeTube-Py"
+Issues = "https://github.com/playeon/TypeTube-Py/issues"
 
 [tool.setuptools.packages.find]
 include = ["typetube*"]
